@@ -1,0 +1,60 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    background-color: brown;
+    height: 100vh;
+    width: 100vw;
+}
+
+.container >.header{
+    height: 100px;
+    background-color: maroon;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.fill-space{
+    flex-grow: 1;
+    height: 10px;
+}
+
+button, label{
+    padding: 20px;
+}
+
+.container >.body{
+    display: flex;
+    flex-direction: row;
+    background-color: black;
+    height: 520px;
+    gap: 10px;
+    padding: 30px;
+}
+
+.container-d, .container-e, .container-f{
+    display: flex;
+    flex-direction: column;
+    background-color: burlywood;
+    padding: 30px;
+    width: 20%;
+    gap: 10px;
+}
+
+.container-e {
+    flex-grow: 1;
+    width: auto;
+    flex-direction: row;
+}
+
+
+.container-1, .container-2, .container-3{
+    display: flex;
+    flex-direction: column;
+    height: 450px;
+    flex-grow: 1;
+    gap: 10px;
+    padding: 10px;
+    background-color: blanchedalmond;
+}
